@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Tanzina Tasmin — Assistant Professor of English, TESOL Researcher, Teacher Trainer & Curriculum Developer from Bangladesh." />
+  <meta name="keywords" content="TESOL, ELT, CLT, Teacher Training, Applied Linguistics, Curriculum Development, Bangladesh" />
+  <meta name="author" content="Tanzina Tasmin" />
+  <title>Tanzina Tasmin | Academic Portfolio</title>
+
+  <!-- Google Fonts: Cormorant Garamond (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet" />
+
+  <!-- Phosphor Icons -->
+  <script src="https://unpkg.com/@phosphor-icons/web@2.1.1/src/index.js"></script>
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="nav" id="navbar">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo">T<span class="accent">.</span>T</a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#experience">Teaching</a></li>
+        <li><a href="#training">Training</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav__actions">
+        <!-- Dark/Light Mode Toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+          <i class="ph-bold ph-sun" id="themeIcon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg-text" aria-hidden="true">TESOL</div>
+    <div class="hero__container">
+      <div class="hero__content">
+        <p class="hero__pre-title">Assistant Professor of English &nbsp;·&nbsp; Bangladesh</p>
+        <h1 class="hero__name">Tanzina<br /><em>Tasmin</em></h1>
+        <p class="hero__typed-wrap">
+          I am a <span id="typedText" class="hero__typed"></span><span class="hero__cursor">|</span>
+        </p>
+        <p class="hero__desc">
+          A dedicated educator and researcher with 10+ years of experience in English Language Teaching, Teacher Training, and Curriculum Development — committed to advancing quality education through innovation and scholarship.
+        </p>
+        <div class="hero__cta">
+          <a href="#research" class="btn btn--primary">View Research</a>
+          <!-- CUSTOMIZE: Replace with your actual CV link -->
+          <a href="assets/Tanzina_Tasmin_CV.pdf" class="btn btn--outline" download>
+            <i class="ph-bold ph-download-simple"></i> Download CV
+          </a>
+        </div>
+        <div class="hero__socials">
+          <!-- CUSTOMIZE: Replace # with your actual profile URLs -->
+          <a href="#" target="_blank" rel="noopener" aria-label="GitHub"><i class="ph-bold ph-github-logo"></i></a>
+          <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="ph-bold ph-linkedin-logo"></i></a>
+          <a href="#" target="_blank" rel="noopener" aria-label="ResearchGate"><i class="ph-bold ph-graduation-cap"></i></a>
+          <a href="#" target="_blank" rel="noopener" aria-label="Google Scholar"><i class="ph-bold ph-book-open-text"></i></a>
+          <a href="mailto:tanzina@example.com" aria-label="Email"><i class="ph-bold ph-envelope-simple"></i></a>
+        </div>
+      </div>
+      <div class="hero__visual" aria-hidden="true">
+        <div class="hero__card">
+          <div class="hero__avatar">
+            <!-- CUSTOMIZE: Replace with your actual photo -->
+            <div class="hero__avatar-placeholder">TT</div>
+          </div>
+          <div class="hero__stats">
+            <div class="stat-item">
+              <span class="stat-num">10+</span>
+              <span class="stat-label">Years Teaching</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num">8+</span>
+              <span class="stat-label">Training Workshops</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num">3+</span>
+              <span class="stat-label">Curriculum Projects</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero__deco-ring" aria-hidden="true"></div>
+        <div class="hero__deco-dot" aria-hidden="true"></div>
+      </div>
+    </div>
+    <div class="hero__scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <i class="ph-bold ph-arrow-down"></i>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">01 &mdash; Profile</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about__grid">
+        <div class="about__text">
+          <p class="about__lead">
+            I am an Assistant Professor of English and a passionate TESOL practitioner committed to transforming English language education through evidence-based pedagogy.
+          </p>
+          <p>
+            With over a decade of experience in English language teaching, teacher training, and curriculum development, I work at the intersection of Applied Linguistics, Communicative Language Teaching (CLT), and educational research. My work is guided by a deep belief in active learning, student-centred pedagogy, and the transformative power of quality education.
+          </p>
+          <p>
+            I have contributed to national-level curriculum initiatives, including the development of a Teacher's Guide for the Class IX <em>Wellbeing</em> textbook under the National Textbook Board of Bangladesh. I am currently aspiring towards international doctoral studies to further my research in TESOL and educational innovation.
+          </p>
+          <div class="about__highlights">
+            <div class="highlight-chip"><i class="ph-fill ph-map-pin"></i> Bangladesh</div>
+            <div class="highlight-chip"><i class="ph-fill ph-chalkboard-teacher"></i> TESOL Educator</div>
+            <div class="highlight-chip"><i class="ph-fill ph-flask"></i> ELT Researcher</div>
+            <div class="highlight-chip"><i class="ph-fill ph-pencil-simple"></i> Curriculum Developer</div>
+          </div>
+        </div>
+        <div class="about__sidebar">
+          <div class="info-card">
+            <h3 class="info-card__title">Academic Identity</h3>
+            <ul class="info-list">
+              <li>
+                <i class="ph-bold ph-building-columns"></i>
+                <div>
+                  <strong>Position</strong>
+                  <span>Assistant Professor of English</span>
+                </div>
+              </li>
+              <li>
+                <i class="ph-bold ph-graduation-cap"></i>
+                <div>
+                  <strong>Specialization</strong>
+                  <span>TESOL / Applied Linguistics</span>
+                </div>
+              </li>
+              <li>
+                <i class="ph-bold ph-translate"></i>
+                <div>
+                  <strong>Teaching Area</strong>
+                  <span>English Language Teaching (ELT)</span>
+                </div>
+              </li>
+              <li>
+                <i class="ph-bold ph-target"></i>
+                <div>
+                  <strong>Goal</strong>
+                  <span>International PhD in TESOL / Education</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== RESEARCH INTERESTS ========== -->
+  <section class="section research" id="research">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">02 &mdash; Scholarship</span>
+        <h2 class="section-title">Research Interests</h2>
+      </div>
+      <p class="section-intro">
+        My research bridges theory and classroom practice, with a focus on transforming English language education in South Asian contexts through evidence-based pedagogy and innovation.
+      </p>
+      <div class="research__grid">
+
+        <div class="research-card" data-index="1">
+          <div class="research-card__icon"><i class="ph-fill ph-student"></i></div>
+          <h3>Active Learning in ELT</h3>
+          <p>Investigating active learning strategies and their impact on learner engagement, motivation, and outcomes in English language classrooms.</p>
+          <div class="research-card__tag">Primary Research Area</div>
+        </div>
+
+        <div class="research-card" data-index="2">
+          <div class="research-card__icon"><i class="ph-fill ph-chalkboard-teacher"></i></div>
+          <h3>Teacher Professional Development</h3>
+          <p>Exploring frameworks for sustained teacher growth, reflective practice, and the role of training in improving classroom instruction quality.</p>
+          <div class="research-card__tag">Core Interest</div>
+        </div>
+
+        <div class="research-card" data-index="3">
+          <div class="research-card__icon"><i class="ph-fill ph-chat-dots"></i></div>
+          <h3>Communicative Language Teaching</h3>
+          <p>Examining CLT methodologies, task-based approaches, and their contextual adaptability in resource-diverse educational environments.</p>
+          <div class="research-card__tag">Core Interest</div>
+        </div>
+
+        <div class="research-card" data-index="4">
+          <div class="research-card__icon"><i class="ph-fill ph-books"></i></div>
+          <h3>Language Learning Methodologies</h3>
+          <p>Comparative analysis of ELT methodologies, including task-based, content-based, and learner-centred instructional approaches.</p>
+          <div class="research-card__tag">Applied Research</div>
+        </div>
+
+        <div class="research-card" data-index="5">
+          <div class="research-card__icon"><i class="ph-fill ph-globe-hemisphere-east"></i></div>
+          <h3>SDG-4 &amp; Quality Education</h3>
+          <p>Aligning classroom innovation with global education goals — ensuring inclusive, equitable, and lifelong learning opportunities through ELT.</p>
+          <div class="research-card__tag">Global Perspective</div>
+        </div>
+
+        <div class="research-card" data-index="6">
+          <div class="research-card__icon"><i class="ph-fill ph-lightbulb"></i></div>
+          <h3>Educational Innovation</h3>
+          <p>Exploring technology integration, gamification, and experiential learning techniques to enhance engagement in tertiary ELT contexts.</p>
+          <div class="research-card__tag">Emerging Interest</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TEACHING EXPERIENCE ========== -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">03 &mdash; Experience</span>
+        <h2 class="section-title">Teaching Experience</h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline__item">
+          <div class="timeline__marker"></div>
+          <div class="timeline__content">
+            <div class="timeline__header">
+              <div>
+                <h3 class="timeline__role">Assistant Professor of English</h3>
+                <!-- CUSTOMIZE: Replace with your institution name -->
+                <p class="timeline__org">[Your Institution Name] &nbsp;·&nbsp; Bangladesh</p>
+              </div>
+              <span class="timeline__date">Present</span>
+            </div>
+            <p class="timeline__desc">Teaching undergraduate English language and literature courses. Designing student-centred curriculum aligned with communicative language teaching methodologies. Mentoring students on academic writing, research skills, and professional communication.</p>
+            <div class="timeline__tags">
+              <span>CLT</span><span>Academic Writing</span><span>Curriculum Design</span><span>Student Mentoring</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline__item">
+          <div class="timeline__marker"></div>
+          <div class="timeline__content">
+            <div class="timeline__header">
+              <div>
+                <h3 class="timeline__role">English Language Trainer</h3>
+                <p class="timeline__org">Teacher Training Programs &nbsp;·&nbsp; Bangladesh</p>
+              </div>
+              <span class="timeline__date">10+ Years</span>
+            </div>
+            <p class="timeline__desc">Delivered professional development workshops for in-service teachers on grammar instruction, reading skill development, ELT and CLT methodologies, presentation skills, and lifelong learning strategies. Designed and facilitated interactive training sessions for educator cohorts.</p>
+            <div class="timeline__tags">
+              <span>Teacher Training</span><span>Workshop Facilitation</span><span>ELT</span><span>Professional Development</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline__item">
+          <div class="timeline__marker"></div>
+          <div class="timeline__content">
+            <div class="timeline__header">
+              <div>
+                <h3 class="timeline__role">Curriculum Developer</h3>
+                <p class="timeline__org">National Textbook Board of Bangladesh</p>
+              </div>
+              <span class="timeline__date">National Project</span>
+            </div>
+            <p class="timeline__desc">Contributed to the development of the Teacher's Guide for the Class IX <em>Wellbeing</em> textbook — a national-level curriculum initiative. Developed training manuals, pedagogical frameworks, educational questionnaires, and assessment instruments aligned with Bangladesh's national education policy.</p>
+            <div class="timeline__tags">
+              <span>National Curriculum</span><span>Teacher's Guide</span><span>Assessment Design</span><span>Policy Alignment</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TEACHER TRAINING ========== -->
+  <section class="section training" id="training">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">04 &mdash; Workshops</span>
+        <h2 class="section-title">Teacher Training &amp; Workshops</h2>
+      </div>
+      <p class="section-intro">
+        I have designed and delivered a range of professional development sessions for in-service teachers, focusing on practical, classroom-ready strategies grounded in ELT and CLT principles.
+      </p>
+      <div class="workshops__grid">
+
+        <div class="workshop-card">
+          <div class="workshop-card__num">01</div>
+          <i class="ph-fill ph-pencil-ruler workshop-card__icon"></i>
+          <h3>Grammar Teaching Strategies</h3>
+          <p>Communicative and context-based approaches to teaching grammar that move beyond rote memorization towards meaningful usage.</p>
+        </div>
+
+        <div class="workshop-card">
+          <div class="workshop-card__num">02</div>
+          <i class="ph-fill ph-book-open workshop-card__icon"></i>
+          <h3>Reading Skills Development</h3>
+          <p>Evidence-based strategies for developing reading comprehension, critical reading, and academic literacy in EFL contexts.</p>
+        </div>
+
+        <div class="workshop-card">
+          <div class="workshop-card__num">03</div>
+          <i class="ph-fill ph-chat-circle-dots workshop-card__icon"></i>
+          <h3>ELT &amp; CLT Methodologies</h3>
+          <p>Practical training on implementing Communicative Language Teaching principles for real-world classroom application.</p>
+        </div>
+
+        <div class="workshop-card">
+          <div class="workshop-card__num">04</div>
+          <i class="ph-fill ph-presentation workshop-card__icon"></i>
+          <h3>Professional Communication &amp; Anchoring</h3>
+          <p>Developing teachers' own professional communication, presentation delivery, and anchoring skills for academic and public contexts.</p>
+        </div>
+
+        <div class="workshop-card">
+          <div class="workshop-card__num">05</div>
+          <i class="ph-fill ph-infinity workshop-card__icon"></i>
+          <h3>Lifelong Learning</h3>
+          <p>Empowering educators with frameworks for continuous professional growth, reflective practice, and self-directed learning strategies.</p>
+        </div>
+
+        <div class="workshop-card">
+          <div class="workshop-card__num">06</div>
+          <i class="ph-fill ph-star workshop-card__icon"></i>
+          <h3>Fun English Activities &amp; Tongue Twisters</h3>
+          <p>Engaging, playful, and gamified activities to make English pronunciation and fluency practice joyful and effective for all learners.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PUBLICATIONS / PROJECTS ========== -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">05 &mdash; Scholarship</span>
+        <h2 class="section-title">Publications &amp; Projects</h2>
+      </div>
+
+      <div class="projects__tabs" id="projectTabs">
+        <button class="tab-btn active" data-tab="research-projects">Research Projects</button>
+        <button class="tab-btn" data-tab="curriculum">Curriculum Work</button>
+        <button class="tab-btn" data-tab="github-repos">GitHub Repositories</button>
+      </div>
+
+      <!-- Research Projects Tab -->
+      <div class="tab-content active" id="research-projects">
+        <div class="pub-list">
+
+          <div class="pub-card">
+            <div class="pub-card__meta">
+              <span class="pub-type pub-type--paper">Working Paper</span>
+              <!-- CUSTOMIZE: Year -->
+              <span class="pub-year">2024</span>
+            </div>
+            <h3 class="pub-card__title">
+              <!-- CUSTOMIZE: Add your actual publication title -->
+              Active Learning Strategies and Student Engagement in EFL University Classrooms: A Bangladesh Perspective
+            </h3>
+            <p class="pub-card__desc">
+              <!-- CUSTOMIZE: Add abstract/description -->
+              [Placeholder — Add your actual publication abstract or description. Include journal name, volume, pages, and DOI when published.]
+            </p>
+            <div class="pub-card__actions">
+              <a href="#" class="pub-link"><i class="ph-bold ph-file-pdf"></i> View Paper</a>
+              <a href="#" class="pub-link"><i class="ph-bold ph-link"></i> DOI</a>
+            </div>
+          </div>
+
+          <div class="pub-card">
+            <div class="pub-card__meta">
+              <span class="pub-type pub-type--thesis">Research Project</span>
+              <span class="pub-year">2023</span>
+            </div>
+            <h3 class="pub-card__title">
+              Teacher Professional Development in CLT: Challenges and Opportunities in the Bangladeshi Context
+            </h3>
+            <p class="pub-card__desc">
+              [Placeholder — Describe your research project here. Include methodology, key findings, and contributions to the field.]
+            </p>
+            <div class="pub-card__actions">
+              <a href="#" class="pub-link"><i class="ph-bold ph-file-text"></i> Read More</a>
+            </div>
+          </div>
+
+          <div class="pub-card pub-card--add">
+            <i class="ph-bold ph-plus-circle"></i>
+            <p>More publications coming soon<br /><small>CUSTOMIZE: Add your papers, conference presentations, and book chapters here</small></p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Curriculum Work Tab -->
+      <div class="tab-content" id="curriculum">
+        <div class="pub-list">
+
+          <div class="pub-card pub-card--featured">
+            <div class="pub-card__badge">National Project</div>
+            <div class="pub-card__meta">
+              <span class="pub-type pub-type--book">Curriculum Document</span>
+              <span class="pub-year">2023–2024</span>
+            </div>
+            <h3 class="pub-card__title">
+              Teacher's Guide: Class IX Wellbeing Textbook
+            </h3>
+            <p class="pub-card__desc">
+              Contributed to the development of the official Teacher's Guide for the Class IX <em>Wellbeing</em> textbook under the National Textbook Board (NCTB) of Bangladesh. This guide provides structured pedagogical frameworks, lesson plans, and activity guides to support teachers in implementing the new curriculum effectively.
+            </p>
+            <div class="pub-card__actions">
+              <a href="#" class="pub-link"><i class="ph-bold ph-book"></i> View Guide</a>
+            </div>
+          </div>
+
+          <div class="pub-card">
+            <div class="pub-card__meta">
+              <span class="pub-type pub-type--paper">Training Manual</span>
+              <span class="pub-year">Ongoing</span>
+            </div>
+            <h3 class="pub-card__title">
+              ELT Training Manuals &amp; Educational Materials
+            </h3>
+            <p class="pub-card__desc">
+              Developed comprehensive training manuals, lesson plan templates, assessment rubrics, and educational questionnaires for teacher training programs. These materials support in-service teacher development across multiple professional competency areas.
+            </p>
+            <div class="pub-card__actions">
+              <a href="#" class="pub-link"><i class="ph-bold ph-folder-open"></i> View Materials</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- GitHub Repos Tab -->
+      <div class="tab-content" id="github-repos">
+        <div class="repos__grid">
+
+          <div class="repo-card">
+            <div class="repo-card__header">
+              <i class="ph-fill ph-folder-open repo-card__icon"></i>
+              <div class="repo-card__lang"><span class="lang-dot" style="background:#e34c26"></span>HTML</div>
+            </div>
+            <h3 class="repo-card__name">elt-resources-collection</h3>
+            <p class="repo-card__desc">A curated collection of ELT lesson plans, activities, and classroom resources for English language teachers.</p>
+            <div class="repo-card__stats">
+              <span><i class="ph-bold ph-star"></i> 0</span>
+              <span><i class="ph-bold ph-git-fork"></i> 0</span>
+            </div>
+            <!-- CUSTOMIZE: Replace with your actual GitHub repo URL -->
+            <a href="#" class="repo-card__link" target="_blank">View Repository <i class="ph-bold ph-arrow-up-right"></i></a>
+          </div>
+
+          <div class="repo-card">
+            <div class="repo-card__header">
+              <i class="ph-fill ph-folder-open repo-card__icon"></i>
+              <div class="repo-card__lang"><span class="lang-dot" style="background:#3572A5"></span>Python</div>
+            </div>
+            <h3 class="repo-card__name">tesol-research-notes</h3>
+            <p class="repo-card__desc">Research notes, annotated bibliographies, and literature reviews on TESOL, CLT, and language acquisition theories.</p>
+            <div class="repo-card__stats">
+              <span><i class="ph-bold ph-star"></i> 0</span>
+              <span><i class="ph-bold ph-git-fork"></i> 0</span>
+            </div>
+            <a href="#" class="repo-card__link" target="_blank">View Repository <i class="ph-bold ph-arrow-up-right"></i></a>
+          </div>
+
+          <div class="repo-card">
+            <div class="repo-card__header">
+              <i class="ph-fill ph-folder-open repo-card__icon"></i>
+              <div class="repo-card__lang"><span class="lang-dot" style="background:#f1c40f"></span>Markdown</div>
+            </div>
+            <h3 class="repo-card__name">teacher-training-workshop-materials</h3>
+            <p class="repo-card__desc">Open-access workshop materials, facilitator guides, and participant handouts for English teacher training programs.</p>
+            <div class="repo-card__stats">
+              <span><i class="ph-bold ph-star"></i> 0</span>
+              <span><i class="ph-bold ph-git-fork"></i> 0</span>
+            </div>
+            <a href="#" class="repo-card__link" target="_blank">View Repository <i class="ph-bold ph-arrow-up-right"></i></a>
+          </div>
+
+          <div class="repo-card">
+            <div class="repo-card__header">
+              <i class="ph-fill ph-folder-open repo-card__icon"></i>
+              <div class="repo-card__lang"><span class="lang-dot" style="background:#2ecc71"></span>Markdown</div>
+            </div>
+            <h3 class="repo-card__name">academic-portfolio</h3>
+            <p class="repo-card__desc">Source code for this personal academic portfolio website — open source for fellow educators to adapt.</p>
+            <div class="repo-card__stats">
+              <span><i class="ph-bold ph-star"></i> 0</span>
+              <span><i class="ph-bold ph-git-fork"></i> 0</span>
+            </div>
+            <a href="#" class="repo-card__link" target="_blank">View Repository <i class="ph-bold ph-arrow-up-right"></i></a>
+          </div>
+
+        </div>
+
+        <!-- GitHub Stats -->
+        <div class="github-stats">
+          <h3 class="github-stats__title">GitHub Activity</h3>
+          <div class="github-stats__cards">
+            <!-- CUSTOMIZE: Replace tanzinatasmin with your actual GitHub username -->
+            <img src="https://github-readme-stats.vercel.app/api?username=tanzinatasmin&show_icons=true&theme=default&hide_border=true&title_color=1a3a5c&icon_color=c8a96e&text_color=444" alt="GitHub Stats" class="github-stats__img" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+            <div class="github-stats__placeholder" style="display:none">
+              <p><i class="ph-bold ph-github-logo"></i> Add your GitHub username to display live stats</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">06 &mdash; Competencies</span>
+        <h2 class="section-title">Skills &amp; Expertise</h2>
+      </div>
+      <div class="skills__grid">
+
+        <div class="skill-group">
+          <h3 class="skill-group__title"><i class="ph-fill ph-chalkboard-teacher"></i> Teaching & Pedagogy</h3>
+          <div class="skill-pills">
+            <span class="skill-pill skill-pill--primary">TESOL</span>
+            <span class="skill-pill skill-pill--primary">ELT</span>
+            <span class="skill-pill skill-pill--primary">CLT</span>
+            <span class="skill-pill">Active Learning</span>
+            <span class="skill-pill">Task-Based Learning</span>
+            <span class="skill-pill">Student-Centred Teaching</span>
+            <span class="skill-pill">Differentiated Instruction</span>
+            <span class="skill-pill">Learner Engagement</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3 class="skill-group__title"><i class="ph-fill ph-flask"></i> Research & Scholarship</h3>
+          <div class="skill-pills">
+            <span class="skill-pill skill-pill--primary">Applied Linguistics</span>
+            <span class="skill-pill skill-pill--primary">Qualitative Research</span>
+            <span class="skill-pill">Educational Research</span>
+            <span class="skill-pill">Literature Review</span>
+            <span class="skill-pill">Questionnaire Design</span>
+            <span class="skill-pill">Classroom-Based Research</span>
+            <span class="skill-pill">Academic Writing</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3 class="skill-group__title"><i class="ph-fill ph-books"></i> Curriculum & Materials</h3>
+          <div class="skill-pills">
+            <span class="skill-pill skill-pill--primary">Curriculum Development</span>
+            <span class="skill-pill skill-pill--primary">Materials Design</span>
+            <span class="skill-pill">Lesson Planning</span>
+            <span class="skill-pill">Assessment Design</span>
+            <span class="skill-pill">Training Manual Development</span>
+            <span class="skill-pill">Needs Analysis</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3 class="skill-group__title"><i class="ph-fill ph-presentation"></i> Professional Skills</h3>
+          <div class="skill-pills">
+            <span class="skill-pill skill-pill--primary">Teacher Training</span>
+            <span class="skill-pill skill-pill--primary">Workshop Facilitation</span>
+            <span class="skill-pill">Presentation &amp; Public Speaking</span>
+            <span class="skill-pill">Academic Writing</span>
+            <span class="skill-pill">Professional Communication</span>
+            <span class="skill-pill">Program Coordination</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CERTIFICATIONS ========== -->
+  <section class="section certifications" id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">07 &mdash; Credentials</span>
+        <h2 class="section-title">Education &amp; Certifications</h2>
+      </div>
+      <div class="certs__grid">
+
+        <!-- CUSTOMIZE: Add your actual degrees and certifications -->
+        <div class="cert-card">
+          <div class="cert-card__icon"><i class="ph-fill ph-graduation-cap"></i></div>
+          <div class="cert-card__body">
+            <span class="cert-card__type">Master's Degree</span>
+            <h3>MA in English Language Teaching / Literature</h3>
+            <!-- CUSTOMIZE: Replace with your actual university -->
+            <p>[Your University Name] &nbsp;·&nbsp; [Year]</p>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-card__icon"><i class="ph-fill ph-graduation-cap"></i></div>
+          <div class="cert-card__body">
+            <span class="cert-card__type">Bachelor's Degree</span>
+            <h3>BA in English Language &amp; Literature</h3>
+            <p>[Your University Name] &nbsp;·&nbsp; [Year]</p>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-card__icon"><i class="ph-fill ph-certificate"></i></div>
+          <div class="cert-card__body">
+            <span class="cert-card__type">Professional Certification</span>
+            <h3>TESOL / CELTA / Other Certification</h3>
+            <p>CUSTOMIZE: Add certification body &amp; year</p>
+          </div>
+        </div>
+
+        <div class="cert-card cert-card--add">
+          <i class="ph-bold ph-plus"></i>
+          <p>Add more certifications, training completions, and professional development records here</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">08 &mdash; Connect</span>
+        <h2 class="section-title">Get In Touch</h2>
+      </div>
+      <div class="contact__grid">
+        <div class="contact__text">
+          <p class="contact__lead">
+            I warmly welcome collaborations, academic discussions, and opportunities related to TESOL research, teacher training, and curriculum development.
+          </p>
+          <p>
+            Whether you are a fellow researcher, educator, PhD programme coordinator, or institution seeking professional development training — I would love to connect. Feel free to reach out via email or LinkedIn.
+          </p>
+          <div class="contact__links">
+            <!-- CUSTOMIZE: Replace with your actual contact details -->
+            <a href="mailto:tanzina@example.com" class="contact-link">
+              <i class="ph-bold ph-envelope-simple"></i>
+              <span>tanzina@example.com</span>
+            </a>
+            <a href="#" class="contact-link" target="_blank">
+              <i class="ph-bold ph-linkedin-logo"></i>
+              <span>linkedin.com/in/tanzinatasmin</span>
+            </a>
+            <a href="#" class="contact-link" target="_blank">
+              <i class="ph-bold ph-github-logo"></i>
+              <span>github.com/tanzinatasmin</span>
+            </a>
+          </div>
+        </div>
+        <div class="contact__card">
+          <h3>Open To</h3>
+          <ul class="open-to-list">
+            <li><i class="ph-fill ph-check-circle"></i> Research Collaborations</li>
+            <li><i class="ph-fill ph-check-circle"></i> PhD Programme Enquiries</li>
+            <li><i class="ph-fill ph-check-circle"></i> Teacher Training Invitations</li>
+            <li><i class="ph-fill ph-check-circle"></i> Curriculum Consulting</li>
+            <li><i class="ph-fill ph-check-circle"></i> Academic Conference Participation</li>
+            <li><i class="ph-fill ph-check-circle"></i> Guest Lectures &amp; Webinars</li>
+          </ul>
+          <a href="assets/Tanzina_Tasmin_CV.pdf" class="btn btn--primary" style="width:100%;justify-content:center;margin-top:1.5rem;" download>
+            <i class="ph-bold ph-download-simple"></i> Download Full CV
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <span class="nav__logo">T<span class="accent">.</span>T</span>
+          <p>Assistant Professor of English &nbsp;·&nbsp; TESOL Researcher<br />Bangladesh</p>
+        </div>
+        <div class="footer__nav">
+          <a href="#about">About</a>
+          <a href="#research">Research</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer__socials">
+          <a href="#" target="_blank" aria-label="GitHub"><i class="ph-bold ph-github-logo"></i></a>
+          <a href="#" target="_blank" aria-label="LinkedIn"><i class="ph-bold ph-linkedin-logo"></i></a>
+          <a href="#" target="_blank" aria-label="ResearchGate"><i class="ph-bold ph-graduation-cap"></i></a>
+          <a href="mailto:tanzina@example.com" aria-label="Email"><i class="ph-bold ph-envelope-simple"></i></a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; <span id="currentYear"></span> Tanzina Tasmin. All rights reserved.</p>
+        <p>Built with academic precision &amp; open-source spirit.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="ph-bold ph-arrow-up"></i>
+  </button>
+
+  <script src="./main.js"></script>
+</body>
+</html>
